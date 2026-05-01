@@ -1,0 +1,126 @@
+{
+  "project_name": "Dent Square Landing Page",
+  "theme": "Light",
+  "archetype": "1 - Organic & Earthy",
+  "design_philosophy": "Emphasizing trust, warmth, and painless care over sterile clinical environments. Combining a premium, spa-like aesthetic with clear conversion actions. This addresses dental anxiety by avoiding clinical blue/white defaults.",
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "Manrope",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight text-stone-900 font-bold",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl tracking-tight text-stone-900 font-bold",
+      "h3": "text-xl sm:text-2xl text-stone-800 font-semibold",
+      "h4": "text-lg sm:text-xl text-stone-800 font-semibold",
+      "body": "text-base text-stone-600 leading-relaxed",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-[#3A564A]"
+    }
+  },
+  "colors": {
+    "background": "bg-[#FAFAF9]",
+    "surface": "bg-white",
+    "primary": "bg-[#3A564A]",
+    "primary_hover": "hover:bg-[#2C4239]",
+    "primary_text": "text-[#3A564A]",
+    "accent": "bg-[#E08570]",
+    "accent_text": "text-[#E08570]",
+    "text_main": "text-stone-900",
+    "text_muted": "text-stone-500",
+    "border": "border-stone-200"
+  },
+  "layout_and_spacing": {
+    "section_padding": "py-20 sm:py-24 lg:py-32",
+    "container": "container mx-auto px-6 sm:px-8",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 lg:gap-12",
+    "card_padding": "p-8 lg:p-10"
+  },
+  "components_strategy": {
+    "header": "Crystal Glass variant: backdrop-blur-2xl bg-white/70, sticky top-0, z-50, border-b border-white/40, subtle shadow-sm",
+    "hero": "Asymmetric layout with bold typography, prominent 5.0 Google Rating badge, overlaid floating review card to establish immediate trust.",
+    "services_bento": "Mode A Tetris grid. Cards with rounded-3xl, bg-white, 1px border-stone-200, hover:-translate-y-1 transition-transform. Mix of square and tall spans.",
+    "reviews_marquee": "Option A Editorial Ribbon. Slow drift, wide gaps, pale surface behind cards.",
+    "buttons": "Shadcn based. rounded-full for softer, approachable feel. Primary button in #3A564A, white text. High contrast hover states.",
+    "forms": "Shadcn Input/Textarea. Focus states must use ring-[#3A564A] to avoid default blue. Generous padding."
+  },
+  "motion_and_interactions": {
+    "hover_states": "Cards lift -translate-y-1 with expanded shadow. Buttons subtly scale up and change bg hue.",
+    "entrance": "Framer motion staggered fade-up for bento grid children."
+  },
+  "icons_and_assets": {
+    "icon_library": "@phosphor-icons/react",
+    "images": {
+      "hero_main": {
+        "url": "https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHw0fHxzbWlsaW5nJTIwd29tYW4lMjBwZXJmZWN0JTIwdGVldGglMjBkZW50aXN0fGVufDB8fHx8MTc3NzYzMjE0M3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Smiling woman representing painless dental care",
+        "placement": "Hero Section Right side / overlay"
+      },
+      "clinic_interior": {
+        "url": "https://images.pexels.com/photos/7789620/pexels-photo-7789620.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Modern clean dental clinic interior",
+        "placement": "Services background or About Section"
+      },
+      "doctor_female": {
+        "url": "https://images.pexels.com/photos/31043312/pexels-photo-31043312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Dr. Anita - Women owned clinic",
+        "placement": "About Section - Team Member"
+      },
+      "doctor_male": {
+        "url": "https://images.pexels.com/photos/14235194/pexels-photo-14235194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Dr. Mohit / Dr. Uday Sharma",
+        "placement": "About Section - Team Member"
+      },
+      "checkup_action": {
+        "url": "https://images.unsplash.com/photo-1758205307960-4a0ec7ad2c0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBjbGluaWMlMjBjaGVja3VwJTIwcGF0aWVudHxlbnwwfHx8fDE3Nzc2MzIxNTN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Gentle dental checkup",
+        "placement": "Why Choose Us / Stats section"
+      }
+    }
+  },
+  "content_requirements": {
+    "clinic_name": "Dent Square / डेंट स्क्वायर",
+    "rating": "5.0★ (77 Google reviews)",
+    "address": "1/353, Viram Khand, Viram Khand 1, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+    "phone": "070075 21904",
+    "hours": "Open · Closes 9 pm",
+    "key_team": [
+      "Dr. Mohit (Dentist)",
+      "Dr. Uday Sharma (Orthodontist)",
+      "Dr. Anita (Ma'am)"
+    ],
+    "services": [
+      "General dentistry",
+      "Orthodontics",
+      "Tooth extraction",
+      "Painless treatment",
+      "Cleaning",
+      "Cosmetic dentistry",
+      "Root canal",
+      "Pediatric dentistry"
+    ],
+    "reviews": [
+      {
+        "name": "Sumit Kumar",
+        "text": "Excellent service and painless treatment."
+      },
+      {
+        "name": "Aparajita Pandey",
+        "text": "Very clean clinic and experienced doctors."
+      },
+      {
+        "name": "Firdous Mansoori",
+        "text": "Highly recommend for any dental procedures."
+      }
+    ]
+  },
+  "testing": {
+    "requirements": "All interactive and key informational elements MUST include data-testid attribute in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "Install and use @phosphor-icons/react for all UI iconography (like Star, Phone, MapPin, CheckCircle).",
+    "Ensure Header has glassmorphism (Crystal Glass) and sticky behavior. Desktop links must be fully visible. NO hamburger menu on desktop.",
+    "Use Shadcn UI for the Contact Form (Input/Textarea/Button). Set up logic to stub MongoDB storage.",
+    "Implement the reviews as an animated Marquee (use framer-motion or react-fast-marquee).",
+    "Never center text blindly—use left alignment for readability except for hero titles if they demand it visually.",
+    "Add 'data-testid' to CTA buttons, nav links, and form submit.",
+    "DO NOT use Inter or standard fonts. Stick strictly to Cabinet Grotesk for Headings and Manrope for body text."
+  ]
+}
