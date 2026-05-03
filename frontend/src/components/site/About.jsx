@@ -16,25 +16,38 @@ export default function About() {
               About the clinic
             </span>
             <h2 className="font-display font-bold text-stone-900 text-4xl sm:text-5xl tracking-tight mt-5 leading-[1.05]">
-              A warm, women-owned practice — built on trust.
+              Modern dental care, delivered with heart.
             </h2>
             <p className="mt-6 text-stone-600 leading-relaxed">
-              Dent Square is a family-friendly dental clinic in the heart of
-              Gomti Nagar, Lucknow. We blend modern dentistry with the kind of
-              old-fashioned care that remembers your name and your last
-              cleaning. Every chair, every visit, every tooth — handled with
-              attention.
+              Dent Square Dental Clinic, Lucknow is a modern dental care
+              center led by{" "}
+              <span className="font-semibold text-stone-900">
+                Dr. Mohit Singh Raghuvanshi
+              </span>{" "}
+              and{" "}
+              <span className="font-semibold text-stone-900">
+                Dr. Priyanka Singh
+              </span>
+              , offering advanced treatments in Dental Implants,
+              Single-Sitting Root Canal (RCT) and Dental Conservation.
+            </p>
+            <p className="mt-4 text-stone-600 leading-relaxed">
+              Equipped with the latest technology and a focus on painless
+              dentistry, the clinic ensures lasting oral health and beautiful
+              smiles. Located in the heart of Lucknow, Dent Square is your
+              trusted destination for expert dental care and personalised
+              treatment plans.
             </p>
             <div className="mt-8 inline-flex items-center gap-3 px-5 py-3 rounded-full bg-[#E08570]/10 border border-[#E08570]/30">
               <Heart className="w-4 h-4 text-[#E08570]" />
               <span className="text-sm font-semibold text-stone-900">
-                Identifies as women-owned
+                Painless dentistry · Latest technology
               </span>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <div className="grid sm:grid-cols-3 gap-5">
+            <div className="grid sm:grid-cols-2 gap-5">
               {TEAM.map((m, i) => (
                 <article
                   key={m.name}

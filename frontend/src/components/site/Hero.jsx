@@ -61,11 +61,11 @@ export default function Hero() {
                 {CLINIC.phoneDisplay}
               </a>
               <a
-                href="#contact"
-                data-testid="hero-contact-btn"
+                href="#visit"
+                data-testid="hero-visit-btn"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white border border-stone-300 text-stone-900 text-sm font-semibold hover:bg-stone-50 hover:border-stone-400 transition-all"
               >
-                Book a Consultation <ArrowRight className="w-4 h-4" />
+                Visit the Clinic <ArrowRight className="w-4 h-4" />
               </a>
             </div>
 

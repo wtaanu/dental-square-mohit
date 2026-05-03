@@ -80,25 +80,18 @@ export const SERVICES = [
 
 export const TEAM = [
   {
-    name: "Dr. Anita",
-    role: "Founder · General Dentist",
-    bio: "Leads Dent Square with over a decade of compassionate, detail-oriented dental care.",
+    name: "Dr. Mohit Singh Raghuvanshi",
+    role: "Co-Founder · Dental Implants & RCT",
+    bio: "Specialist in dental implants and single-sitting root canal treatment. Known for clear explanations and genuinely painless procedures.",
+    image:
+      "https://customer-assets.emergentagent.com/job_smile-square/artifacts/eu2f4tlv_photo.png",
+  },
+  {
+    name: "Dr. Priyanka Singh",
+    role: "Co-Founder · Dental Conservation",
+    bio: "Focused on conservative dentistry and personalised treatment plans that preserve your natural smile for the long run.",
     image:
       "https://images.pexels.com/photos/31043312/pexels-photo-31043312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  },
-  {
-    name: "Dr. Mohit",
-    role: "Senior Dentist",
-    bio: "Known for clear explanations and treatments that genuinely don't hurt.",
-    image:
-      "https://images.pexels.com/photos/14235194/pexels-photo-14235194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  },
-  {
-    name: "Dr. Uday Sharma",
-    role: "Orthodontist",
-    bio: "Specialist in braces and aligners — straight teeth, confident smiles.",
-    image:
-      "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=80",
   },
 ];
 

@@ -7,7 +7,6 @@ const NAV = [
   { label: "Services", href: "#services" },
   { label: "Reviews", href: "#reviews" },
   { label: "Visit", href: "#visit" },
-  { label: "Contact", href: "#contact" },
 ];
 
 export default function Header() {

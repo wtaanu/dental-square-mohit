@@ -5,7 +5,6 @@ import Services from "@/components/site/Services";
 import WhyUs from "@/components/site/WhyUs";
 import Reviews from "@/components/site/Reviews";
 import Visit from "@/components/site/Visit";
-import Contact from "@/components/site/Contact";
 import Footer from "@/components/site/Footer";
 import FloatingCall from "@/components/site/FloatingCall";
 
@@ -19,7 +18,6 @@ export default function LandingPage() {
       <WhyUs />
       <Reviews />
       <Visit />
-      <Contact />
       <Footer />
       <FloatingCall />
     </main>
